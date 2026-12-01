@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صيّاد · Sayad – الصيد من الشاطئ فالمغرب</title>
+<meta name="description" content="صيّاد: الموج، الريح، المد والجزر وأحسن وقت للصيد من الشاطئ، من السعيدية حتى لكويرة. Sayad : houle, vent, marée et meilleur moment pour pêcher du bord au Maroc.">
+<style>
+:root{--sable:#F3E3C3;--sable2:#EADBB8;--card:#FFFBF2;--ink:#14213D;--mut:#4A5270;--maj:#3B3BB3;--terre:#B5441C;--safran:#F2A93B;--zel:#1F7A5A;--line:#DDBF8C}
+@media (prefers-color-scheme:dark){:root{--sable:#0E1330;--sable2:#161C40;--card:#161C40;--ink:#EDEEF8;--mut:#A9AFD0;--maj:#A3A4FF;--terre:#F2A93B;--line:#2C3463}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sable);color:var(--ink);font:17px/1.6 "Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif}
+a{color:var(--maj)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sable) 88%,transparent);backdrop-filter:blur(8px)}
+header .wrap{display:flex;align-items:center;gap:12px;height:64px}
+header b{font-size:22px;flex:1}
+.lang{border:1.5px solid var(--ink);background:var(--safran);color:#14213D;border-radius:999px;height:44px;padding:0 18px;font:700 16px inherit;cursor:pointer}
+.hero{position:sticky;top:64px;min-height:70vh;display:grid;place-items:center;text-align:center;padding:24px 0 60px}
+.hero svg{width:170px;height:170px}
+.hero .s{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1s ease forwards}
+.hero .s:nth-child(2){animation-delay:.1s}.hero .s:nth-child(3){animation-delay:.2s}.hero .s:nth-child(4){animation-delay:.3s}.hero .s:nth-child(5){animation-delay:.4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1{font-size:clamp(44px,9vw,64px);line-height:1.1;margin:6px 0 0;color:var(--maj);animation:rise .6s both .6s}
+.hero p{margin:8px auto 0;max-width:30ch;color:var(--mut);font-size:19px;animation:rise .6s both .8s}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--maj);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 22px;animation:rise .6s both 1s}
+@keyframes rise{from{opacity:0;transform:translateY(28px) scale(.97)}}
+.sheet{position:relative;z-index:2;background:var(--sable);border-radius:28px 28px 0 0;box-shadow:0 -10px 30px #14213D22;padding:14px 0 40px}
+.handle{width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1.5px solid var(--ink);border-radius:22px;padding:18px;opacity:0;transform:translateY(36px) scale(.96);transition:opacity .6s,transform .6s cubic-bezier(.2,.9,.25,1.15)}
+.card.in{opacity:1;transform:none}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0;color:var(--mut)}
+.ico{font-size:28px;display:block;margin-bottom:6px}
+h2{font-size:24px;margin:34px 0 14px}
+.note{background:var(--sable2);border-radius:18px;padding:14px 16px;color:var(--mut)}
+footer{padding:28px 0 40px;color:var(--mut);font-size:15px}
+footer a{margin-inline-end:16px}
+[data-l]{display:none}
+html[lang=ar] [data-l=ar],html[lang=fr] [data-l=fr]{display:revert}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero .s{stroke-dashoffset:0}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <b><span data-l="ar">صيّاد</span><span data-l="fr">Sayad</span></b>
+  <button class="lang" id="lang" type="button"><span data-l="ar">Français</span><span data-l="fr">العربية</span></button>
+</div></header>
+
+<section class="hero"><div>
+  <svg viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle class="s" pathLength="1" cx="78" cy="38" r="14" stroke="var(--terre)" stroke-width="5"/>
+    <path class="s" pathLength="1" d="M10 86V58h8v-8h8v8h8v-8h8v8h8v28" stroke="var(--terre)" stroke-width="5"/>
+    <path class="s" pathLength="1" d="M40 54 L104 18" stroke="var(--ink)" stroke-width="3"/>
+    <path class="s" pathLength="1" d="M104 18 Q110 60 96 78" stroke="var(--ink)" stroke-width="1.5"/>
+    <path class="s" pathLength="1" d="M6 96q12-10 24 0t24 0 24 0 24 0 24 0" stroke="var(--maj)" stroke-width="6"/>
+  </svg>
+  <h1>صيّاد</h1>
+  <p data-l="ar">الموج، الريح، المد والجزر وأحسن وقت للصيد من الشاطئ، من السعيدية حتى لكويرة.</p>
+  <p data-l="fr">Houle, vent, marée et meilleur moment pour pêcher du bord, de Saïdia à Lagouira.</p>
+  <a class="cta" href="#app"><span data-l="ar">قريباً على Google Play</span><span data-l="fr">Bientôt sur Google Play</span></a>
+</div></section>
+
+<main class="sheet" id="app"><div class="wrap">
+  <div class="handle"></div>
+  <div class="grid">
+    <div class="card"><span class="ico">🎯</span>
+      <h3 data-l="ar">جواب واحد، دغيا</h3><h3 data-l="fr">Une réponse, tout de suite</h3>
+      <p data-l="ar">نقطة على 10 للبلاصة ديالك، دابا وساعة بساعة، مع أحسن وقت فالنهار.</p>
+      <p data-l="fr">Une note sur 10 pour ton spot, maintenant et heure par heure, avec le meilleur moment du jour.</p></div>
+    <div class="card"><span class="ico">🌊</span>
+      <h3 data-l="ar">أحوال البحر لـ 59 بلاصة</h3><h3 data-l="fr">Météo marine pour 59 spots</h3>
+      <p data-l="ar">الموج، الريح، الضغط، حرارة الما، والمد والجزر محسوب فالتيليفون. خريطة مرسومة خدامة بلا أنترنيت.</p>
+      <p data-l="fr">Houle, vent, pression, température de l'eau, marées calculées sur le téléphone. Carte dessinée, même hors ligne.</p></div>
+    <div class="card"><span class="ico">🎣</span>
+      <h3 data-l="ar">المونتاج ديال النهار</h3><h3 data-l="fr">Le montage du jour</h3>
+      <p data-l="ar">الرصاص المناسب حسب الريح والموج، المونتاج، الطعم والحوت اللي ممكن يعض.</p>
+      <p data-l="fr">Le plomb selon le vent et la houle, le montage, l'appât et les poissons probables.</p></div>
+    <div class="card"><span class="ico">📖</span>
+      <h3 data-l="ar">موسوعة الصياد</h3><h3 data-l="fr">Encyclopédie du pêcheur</h3>
+      <p data-l="ar">الحوت بالتصاور والسمية بالدارجة، الطعم، الحوت الخطير والإسعافات، والعتاد.</p>
+      <p data-l="fr">Poissons en photos avec leur nom en darija, appâts, poissons dangereux et premiers gestes, matériel.</p></div>
+    <div class="card"><span class="ico">📓</span>
+      <h3 data-l="ar">كرني الصيد</h3><h3 data-l="fr">Carnet de prises</h3>
+      <p data-l="ar">سجّل الحوت اللي حكمتي. كلشي كيبقى فالتيليفون، بلا حساب.</p>
+      <p data-l="fr">Note tes prises. Tout reste sur ton téléphone, sans compte.</p></div>
+    <div class="card"><span class="ico">🌙</span>
+      <h3 data-l="ar">مصاوب لحاشية البحر</h3><h3 data-l="fr">Fait pour le bord de mer</h3>
+      <p data-l="ar">وضع الليل الأحمر، بوطونات كبار، تذكير الصباح، وتنبيه ملي يكون غدا مزيان.</p>
+      <p data-l="fr">Mode nuit rouge, gros boutons, rappel du matin et alerte quand demain s'annonce bon.</p></div>
+  </div>
+
+  <h2 data-l="ar">فابور</h2><h2 data-l="fr">Gratuit</h2>
+  <p class="note" data-l="ar">3 أيام ديال التوقعات فابور. فيديو قصير واحد كيحل الأيام من 4 حتى 7. التوقعات تبقى توقعات: شوف البحر ديما قبل ما تستقر، خصوصاً فوق الصخر.</p>
+  <p class="note" data-l="fr">3 jours de prévisions gratuits. Une seule courte vidéo débloque les jours 4 à 7. Les prévisions restent des prévisions : regarde toujours la mer avant de t'installer, surtout sur la roche.</p>
+
+  <footer>
+    <a href="confidentialite.html"><span data-l="ar">سياسة الخصوصية</span><span data-l="fr">Politique de confidentialité</span></a>
+    <a href="mailto:sayad.application@gmail.com">sayad.application@gmail.com</a>
+    <p><span data-l="ar">معطيات الطقس:</span><span data-l="fr">Données météo :</span> MET Norway · NOAA WaveWatch III, OISST · EOT20</p>
+  </footer>
+</div></main>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function set(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('sayad-lang',l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('sayad-lang')}catch(e){}
+  if(saved==='fr'||(!saved&&/^fr/.test(navigator.language||'')))set('fr');
+  document.getElementById('lang').onclick=function(){set(root.lang==='ar'?'fr':'ar')};
+  var hero=document.querySelector('.hero');
+  addEventListener('scroll',function(){var y=scrollY;hero.style.transform='translateY('+(y*.45)+'px)';hero.style.opacity=Math.max(.2,1-y/600)},{passive:true});
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
+  document.querySelectorAll('.card').forEach(function(c,i){c.style.transitionDelay=(i%2)*80+'ms';if(io)io.observe(c);else c.classList.add('in')});
+})();
+</script>
+</body>
+</html>
